@@ -4,7 +4,7 @@ A Java console application for running a simulated traffic district. Administrat
 
 ## My contribution
 
-I worked on the administration and reporting code in this Ain Shams University team project. My changes include the [administrator menu](src/Admin/Admin.java), the [console screens](src/Admin/Display.java), and [traffic reports](src/Admin/TrafficReport.java). The reports summarize violations by zone and type. [My commits in the team repository](https://github.com/YoussefS14/Traffic_Management_System/commits/main/?author=Marwansobhy1911)
+I worked on the administration and reporting code in this Ain Shams University team project. My changes include the [administrator menu](src/Admin/Admin.java), the [console screens](src/Admin/Display.java), and [traffic reports](src/Admin/TrafficReport.java). The reports summarize violations by zone and type. [One change covering the menu, display and reports](https://github.com/YoussefS14/Traffic_Management_System/commit/e7b42a11d8a0f70b434876e5d076f492300dab17) · [My commits in the team repository](https://github.com/YoussefS14/Traffic_Management_System/commits/main/?author=Marwansobhy1911)
 
 ## Try the local demo
 
@@ -18,11 +18,7 @@ java -cp out Main
 
 Choose **Login** and enter `DemoAdmin`, `DemoOfficer`, or `DemoOwner`. Each fictional account uses `DemoOnly123`. Start as the administrator to explore the zones, then switch to the officer to record a violation. Exiting via the main menu saves changes to the local [File](File) directory.
 
-## <picture><img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width="50px"></picture> About the Project
-
-<picture>
-  <img align="right" src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Right_Side.gif?raw=true" width="250px">
-</picture>
+## About the project
 
 <br><br>
 
@@ -37,26 +33,9 @@ Choose **Login** and enter `DemoAdmin`, `DemoOfficer`, or `DemoOwner`. Each fict
 
 ---
 
-## <picture><img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Skills.gif?raw=true" width="50px"></picture> Tech Stack
+## Tools
 
-<p align="center">
-  &emsp;
-  <a href="https://www.java.com" target="_blank">
-    <img alt="Java" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="40" height="40">
-  </a>
-  &emsp;
-  <a href="https://www.jetbrains.com/idea/" target="_blank">
-    <img alt="IntelliJ IDEA" src="https://img.shields.io/badge/IntelliJ_IDEA-000000.svg?style=for-the-badge&logo=intellij-idea&logoColor=white">
-  </a>
-  &emsp;
-  <a href="https://git-scm.com/" target="_blank">
-    <img alt="Git" src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white">
-  </a>
-  &emsp;
-  <a href="https://github.com" target="_blank">
-    <img alt="GitHub" src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white">
-  </a>
-</p>
+Java, IntelliJ IDEA, Git and GitHub.
 
 ---
 
@@ -87,7 +66,7 @@ Choose **Login** and enter `DemoAdmin`, `DemoOfficer`, or `DemoOwner`. Each fict
 ## 🧭 UML Class Diagram
 
 <p align="center">
-  📄 <a href="Traffic Management System UML.pdf" target="_blank">Click here to open UML PDF</a>
+  📄 <a href="Traffic%20Management%20System%20UML.pdf" target="_blank">Click here to open UML PDF</a>
 </p>
 
 > The diagram shows the relationships between: `Account`, `Admin`, `Owner`, `TrafficOfficer`, `Zone`, `Traffic_Lights`, `Vehicle`, `Traffic_Violation`, `Notification`, `TrafficReport`, `File_Processing`, `Display`, and `Exc`.
