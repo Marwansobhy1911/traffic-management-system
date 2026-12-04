@@ -1,12 +1,22 @@
-<h1 align="center"><b>🚦 Traffic Management System </b></h1>
+# Traffic Management System
 
-<p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Time+New+Roman&color=cyan&size=25&center=true&vCenter=true&width=600&height=100&lines=OOP+Project;Traffic+Management+System;Java+Console+Application;Ain+Shams+University" />
-  </a>
-</p>
+A Java console application for running a simulated traffic district. Administrators manage zones and review traffic reports, officers record violations, and vehicle owners check their notifications. The application keeps the district's state in local text files between sessions.
 
-<br>
+## My contribution
+
+I worked on the administration and reporting code in this Ain Shams University team project. My changes include the [administrator menu](src/Admin/Admin.java), the [console screens](src/Admin/Display.java), and [traffic reports](src/Admin/TrafficReport.java). The reports summarize violations by zone and type. [My commits in the team repository](https://github.com/YoussefS14/Traffic_Management_System/commits/main/?author=Marwansobhy1911)
+
+## Try the local demo
+
+From the repository root in PowerShell, with a current JDK installed:
+
+```powershell
+$sources = (Get-ChildItem src -Recurse -Filter *.java).FullName
+javac -encoding UTF-8 -d out $sources
+java -cp out Main
+```
+
+Choose **Login** and enter `DemoAdmin`, `DemoOfficer`, or `DemoOwner`. Each fictional account uses `DemoOnly123`. Start as the administrator to explore the zones, then switch to the officer to record a violation. Exiting via the main menu saves changes to the local [File](File) directory.
 
 ## <picture><img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width="50px"></picture> About the Project
 
